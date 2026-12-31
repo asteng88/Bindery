@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Bindery
+GenericName=JW Library Backup Merger
+Comment=Inspect, upgrade, and merge JW Library (.jwlibrary) user-data backups
+Exec=bindery %F
+Icon=bindery
+Terminal=false
+Categories=Utility;
+StartupWMClass=bindery
+Keywords=jwlibrary;backup;merge;sqlite;

@@ -1,0 +1,35 @@
+[project]
+repo = "asteng88/Bindery"
+name = "Bindery"
+tagline = "JW Library Backup Inspector, Version Upgrader & Merger"
+homepage = "https://station88retro.com"
+publisher = "Station88 - Andrew Thomas"
+app_id = "io.github.asteng88.bindery"
+app_type = "desktop"
+categories = ["Utility"]
+
+[brand]
+theme = "ocean"
+icon = "assets/bindery.png"
+icon_mount = "squircle"
+wordmark_style = "bevel"
+animation = "aurora"
+glass_shine = true
+header_divider = true
+version_badge = true
+
+[install]
+env_prefix = "BINDERY"
+binaries = ["bindery"]
+modify_path = true
+start_menu = "auto"
+desktop_shortcut = false
+
+[release]
+checksum_file = "SHA256SUMS.txt"
+
+[release.assets]
+windows-x86_64 = "Bindery-{version}-windows-x86_64.zip"
+macos-arm64 = "Bindery-{version}-macos-arm64.dmg"
+macos-x86_64 = "Bindery-{version}-macos-x86_64.dmg"
+linux-x86_64 = "Bindery-{version}-linux-x86_64.tar.gz"
