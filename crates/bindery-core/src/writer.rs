@@ -2,8 +2,8 @@
 //! Emits canonical Schema v16 by default, or seamlessly adopts a higher future schema
 //! (v17+) captured from an input backup, preserving extra columns and unknown tables.
 
-use crate::jwl::model::*;
-use crate::jwl::schema::{
+use crate::model::*;
+use crate::schema::{
     list_tables, table_columns, GRDB_MIGRATIONS, LATEST_SCHEMA_VERSION,
     SCHEMA_V16_TABLES_AND_INDEXES, SCHEMA_V16_TRIGGERS,
 };

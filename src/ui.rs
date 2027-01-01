@@ -1,6 +1,6 @@
 //! Elegant ModernRust desktop interface for Bindery.
 
-use crate::jwl::{
+use bindery_core::{
     merge_archives, read_jwlibrary, write_jwlibrary, ConflictPolicy, JwlArchive, MergeOptions,
     MergeResult, LATEST_SCHEMA_VERSION,
 };

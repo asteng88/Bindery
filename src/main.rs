@@ -1,6 +1,6 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
-mod jwl;
+use bindery_core as jwl;
 mod ui;
 
 use anyhow::Result;

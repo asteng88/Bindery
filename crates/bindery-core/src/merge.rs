@@ -1,8 +1,8 @@
 //! Lossless, conflict-aware merge engine for combining 1..N JW Library backups
 //! across different schema versions into a unified Schema v16 `JwlArchive`.
 
-use crate::jwl::model::*;
-use crate::jwl::schema::{DEFAULT_PLAYLIST_ACCURACIES, DEFAULT_THUMBNAIL_PNG, LATEST_SCHEMA_VERSION};
+use crate::model::*;
+use crate::schema::{DEFAULT_PLAYLIST_ACCURACIES, DEFAULT_THUMBNAIL_PNG, LATEST_SCHEMA_VERSION};
 use chrono::{DateTime, Utc};
 use std::collections::{HashMap, HashSet};
 use uuid::Uuid;
@@ -169,7 +169,7 @@ pub fn merge_archives(archives: &[JwlArchive], opts: &MergeOptions) -> MergeResu
         let ver = a.effective_schema_version();
         if ver < target_schema_version {
             report.schema_upgrades.push(format!(
-                "{} (schema v{} → v{})",
+                "{} (schema v{} â†’ v{})",
                 a.file_name, ver, target_schema_version
             ));
         }

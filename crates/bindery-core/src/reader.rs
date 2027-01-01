@@ -1,8 +1,8 @@
 //! Version-agnostic reader for `.jwlibrary` backup archives (supports schema v5 through v16+
 //! and dynamically captures unknown future columns & tables for forward compatibility).
 
-use crate::jwl::model::*;
-use crate::jwl::schema::{
+use crate::model::*;
+use crate::schema::{
     capture_live_schema, extra_columns_for, has_col, list_tables, table_columns, KNOWN_TABLES,
     LATEST_SCHEMA_VERSION,
 };

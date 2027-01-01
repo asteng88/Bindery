@@ -8,7 +8,7 @@ use std::collections::HashSet;
 pub const LATEST_SCHEMA_VERSION: i32 = 16;
 
 /// Embedded default thumbnail PNG (542 bytes) used if no input archive supplies one.
-pub const DEFAULT_THUMBNAIL_PNG: &[u8] = include_bytes!("../../assets/default_thumbnail.png");
+pub const DEFAULT_THUMBNAIL_PNG: &[u8] = include_bytes!("../assets/default_thumbnail.png");
 
 /// GRDB migration identifiers expected in a v16 userData.db.
 pub const GRDB_MIGRATIONS: &[&str] = &["v9", "v10", "v11", "v12", "v13", "v14"];
@@ -400,7 +400,7 @@ pub fn capture_live_schema(
     conn: &Connection,
     schema_version: i32,
     source_device: String,
-) -> rusqlite::Result<crate::jwl::model::CapturedSchema> {
+) -> rusqlite::Result<crate::model::CapturedSchema> {
     let mut table_ddls = Vec::new();
     let mut index_ddls = Vec::new();
     let mut trigger_ddls = Vec::new();
@@ -433,7 +433,7 @@ pub fn capture_live_schema(
         }
     }
 
-    Ok(crate::jwl::model::CapturedSchema {
+    Ok(crate::model::CapturedSchema {
         schema_version,
         source_device,
         table_ddls,

@@ -1,0 +1,18 @@
+[package]
+name = "bindery-android-ffi"
+version = "0.2.0"
+edition = "2021"
+authors = ["Station88 - Andrew Thomas"]
+description = "JNI bridge exposing bindery-core to the Bindery Android app."
+license = "MIT"
+
+[lib]
+name = "bindery_android_ffi"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+bindery-core = { path = "../bindery-core" }
+jni = "0.21"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+anyhow = "1.0"
